@@ -1,7 +1,7 @@
 <!-- The images are drawn by scripts/build_galaxy.py. Edit the text there, then run it again. -->
 
 <p align="center">
-  <img src="./assets/galaxy/system.svg" width="100%" alt="Alexander Sanford (Patcharapol Pantawee), CS at Khon Kaen University. Planets Nabla and Social × Mental Health orbit the sun, with a belt of languages: TypeScript, C++, Python, Java, Go (learning). Always learning, always shipping." />
+  <img src="./assets/galaxy/system.svg" width="100%" alt="Alexander Sanford (Patcharapol Pantawee), CS at Khon Kaen University. Planets Nabla and Social × Mental Health orbit the sun, with a belt of languages: TypeScript, C++, Python, Java. Still in orbit, still learning." />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/galaxy/signal.svg" width="100%" alt="I'd rather understand a system than just use it. Born 2006, studying CS in Khon Kaen, Thailand." />
+  <img src="./assets/galaxy/signal.svg" width="100%" alt="I'd rather understand a system than just use it. This profile logs my progress; from humble beginnings to everything yet to come." />
 </p>
 
 <p align="center">

@@ -205,7 +205,7 @@ def system():
     )
 
     # Belt of languages.
-    belt_r, langs = 244, ["TypeScript", "C++", "Python", "Java", "Go · learning"]
+    belt_r, langs = 244, ["TypeScript", "C++", "Python", "Java"]
     svg.css.append(spin("belt", 220, 0))
     svg.add(f'<g class="belt"><circle cx="{cx}" cy="{cy}" r="{belt_r}" fill="none" stroke="#2A3854" stroke-dasharray="3 4"/>')
     for i, label in enumerate(langs):
@@ -254,7 +254,7 @@ def system():
     svg.add(f'<circle cx="{cx}" cy="{cy}" r="46" fill="url(#sun)"/>')
     svg.text(cx, cy + 12, "AS", "serif", 34, "#0A1020", anchor="middle")
 
-    svg.text(32, 650, "Always learning, always shipping.", "serif-italic", 22, ACCENT)
+    svg.text(32, 650, "Still in orbit, still learning.", "serif-italic", 22, ACCENT)
     svg.text(800, 647, "featured planets · details below", "mono", 11, "#6E7F9C", anchor="end")
     svg.save("system.svg")
 
@@ -372,7 +372,7 @@ def building():
 def signal():
     pad, col = 32, 620
     quote = wrap("serif", 28, "I'd rather understand a system than just use it.", col)
-    about = wrap("sans", 14, "Born 2006, studying CS in Khon Kaen, Thailand. This profile logs my progress; from humble beginnings to everything yet to come.", col)
+    about = wrap("sans", 14, "This profile logs my progress; from humble beginnings to everything yet to come.", col)
     quote_top = pad + 11 + 12
     about_top = quote_top + len(quote) * 35 + 12
     h = round(about_top + len(about) * 22.4 + pad)
