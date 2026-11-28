@@ -1,40 +1,32 @@
-<h1 align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg">
-  <img alt="Hi, I'm Alexander Sanford" src="./assets/typing-light.svg">
-</picture>
-</h1>
-
-<div align="center">
-<h3>  Alexander Sanford (Patcharapol Pantawee) | 💻 Computer Science Student @ KKU |  TH 👋</h3>
-</div>
-
-<h3 align="center">About me</h3>
-
-<p align="left">
-  I'm Alexander, born 2006, living in Khon Kaen, Thailand, and studying Computer Science at KKU.
-  Outside of coursework I build things because I'd rather understand a system than just use it —
-  that curiosity is most of what shows up in these repos.
-</p>
-
-<p align="left">
-  This profile is a collection of my progress, from my humble beginnings to everything yet to come.
-</p>
-
-<h3 align="center">Contact</h3>
+<!-- The images are drawn by scripts/build_galaxy.py. Edit the text there, then run it again. -->
 
 <p align="center">
-  <a href="mailto:alexander.sanford.contact@pm.me">
-    <img src="https://img.shields.io/badge/Contact_Me-2E3440?style=for-the-badge&logo=protonmail&logoColor=white" />
-  </a>
+  <img src="./assets/galaxy/system.svg" width="100%" alt="Alexander Sanford (Patcharapol Pantawee), CS at Khon Kaen University. Planets Nabla and Social × Mental Health orbit the sun, with a belt of languages: TypeScript, C++, Python, Java, Go (learning). Always learning, always shipping." />
 </p>
 
 <p align="center">
-  <sub>alexander.sanford.contact@pm.me</sub>
+  <img src="./assets/galaxy/planets-label.svg" width="100%" alt="Featured planets: 2 public repos" />
 </p>
 
 <p align="center">
-  <a href="https://alexanderdev-src.github.io/">
-    <img src="./assets/portfolio-button.svg" alt="Visit my portfolio — alexanderdev-src.github.io" width="460" />
-  </a>
+  <a href="https://github.com/AlexanderDev-src/nabla"><img src="./assets/galaxy/planet-nabla.svg" width="49%" alt="Planet I, Nabla: tiny reverse-mode autodiff engine and neural net library in C++23. 98.40% MNIST accuracy. View repo." /></a>
+  <a href="https://github.com/AlexanderDev-src/DataSci_Social_and_MentalHealth"><img src="./assets/galaxy/planet-social.svg" width="49%" alt="Planet II, Social × Mental Health: how daily lifestyle and social media use relate to mental health. DASS-21, Thai version. View repo." /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/galaxy/building.svg" width="100%" alt="Now building: Phone Shop System, a database project for a mobile phone shop with a domain-driven core and Clean Architecture, on Elysia and PostgreSQL. In progress, private org repo." />
+</p>
+
+<p align="center">
+  <img src="./assets/galaxy/signal.svg" width="100%" alt="I'd rather understand a system than just use it. Born 2006, studying CS in Khon Kaen, Thailand." />
+</p>
+
+<p align="center">
+  <a href="https://alexanderdev-src.github.io/"><img src="./assets/galaxy/portfolio.svg" width="320" alt="Visit my portfolio: alexanderdev-src.github.io" /></a>
+</p>
+
+<p align="center">
+  <a href="mailto:alexander.sanford.contact@pm.me"><code>alexander.sanford.contact@pm.me</code></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/alexanderxorpatcharapol/"><code>LinkedIn ↗</code></a>
 </p>
